@@ -1,2 +1,2 @@
-- [Release Page](https://github.com/foxverse/3ds-oc-setup/releases/latest")
+- [Release Page](https://github.com/foxverse/3ds-oc-setup/releases/latest)
 - Source Code
